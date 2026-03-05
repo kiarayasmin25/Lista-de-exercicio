@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: aliceblue;
+}
+
+.topo {
+    background-color: rgb(48, 48, 146);
+    height: 100px;
+    text-align: center;
+    line-height: 80px;
+}
+
+.conteudo {
+    background-color: gray;
+    height: 400px;
+    text-align: center;
+    line-height: 300px;
+}
+
+.rodape {
+    background-color: rgb(0, 0, 0);
+    height: 80px;
+    text-align: center;
+    line-height: 80px;
+}

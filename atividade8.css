@@ -1,0 +1,13 @@
+.botao-verde {
+    background-color: #28a745; 
+    color: white; 
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.botao-verde:hover {
+    background-color: #318244; 
+}

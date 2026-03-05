@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+}
+
+.container {
+    display: flex;          
+    height: 100vh;          
+}
+
+.coluna {
+    width: 33.33%;          
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.coluna1 {
+    background-color: #e615a0; 
+}
+
+.coluna2 {
+    background-color: #3118d5; 
+}
+
+.coluna3 {
+    background-color: #840379; 
+}
